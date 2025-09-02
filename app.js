@@ -1,4 +1,4 @@
-const apiKey = '13290fa6'; // API key
+
 
 const moviesContainer = document.getElementById('moviesContainer');
 
